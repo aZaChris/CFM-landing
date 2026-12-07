@@ -53,13 +53,14 @@ export default function Contact() {
         <Reveal as="figure" className="contact-media" delay={150}>
           <div className="tile-frame">
             <img
-              src="/assets/img/reception.jpg"
-              width="576"
-              height="576"
+              src="/assets/img/aula-verde.jpg"
+              width="640"
+              height="475"
               loading="lazy"
-              alt="L'ingresso del CFM con il logo a forma di chitarra sulla parete rossa."
+              alt="Un'aula del CFM con parete verde e una grande stampa dei Beatles."
             />
           </div>
+          <figcaption>Ogni aula ha il suo colore e il suo carattere.</figcaption>
         </Reveal>
       </div>
     </section>

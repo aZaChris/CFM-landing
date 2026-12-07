@@ -29,15 +29,24 @@ export default function Hero() {
             ))}
           </h1>
 
-          <blockquote className="hero-quote intro" style={{ '--d': `${200 + words * 55}ms` }}>
-            <p>
-              “Personale sempre disponibile e gentile. Attrezzatura nelle varie aule sofisticata e di qualità. Ottima
-              sala prove con ambiente climatizzato e strumentazione veramente super!”
+          <div className="hero-proof intro" style={{ '--d': `${200 + words * 55}ms` }}>
+            <p className="hero-score">
+              <span className="hero-score-num" aria-hidden="true">
+                {String(RATING.value).replace('.', ',')}
+              </span>
+              <span className="hero-score-meta" aria-hidden="true">
+                <span className="stars">★★★★★</span>
+                <span>{RATING.count} recensioni su Google</span>
+              </span>
+              <span className="visually-hidden">
+                Valutazione {String(RATING.value).replace('.', ',')} su 5 da {RATING.count} recensioni su Google
+              </span>
             </p>
-            <footer>
-              <span className="stars" aria-hidden="true">★★★★★</span> Giuseppe Madonia, Local Guide su Google
-            </footer>
-          </blockquote>
+            <blockquote className="hero-quote">
+              <p>“Ottima sala prove con ambiente climatizzato e strumentazione veramente super!”</p>
+              <footer>Giuseppe Madonia, Local Guide</footer>
+            </blockquote>
+          </div>
 
           <div className="cta-group intro" style={{ '--d': `${320 + words * 55}ms` }}>
             <a className="btn btn-primary" href={PHONE.href}>
@@ -47,10 +56,6 @@ export default function Hero() {
               Indicazioni stradali
             </ExternalLink>
           </div>
-
-          <p className="rating-line intro" style={{ '--d': `${420 + words * 55}ms` }}>
-            <strong>4,9 su 5</strong> · {RATING.count} recensioni su Google
-          </p>
         </div>
 
         <figure className="hero-media">

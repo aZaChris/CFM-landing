@@ -70,15 +70,6 @@ export const SPACES = [
     title: 'Lezioni individuali',
     text: 'Postazioni attrezzate con strumenti e amplificazione.',
   },
-  {
-    src: '/assets/img/aula-verde.jpg',
-    width: 640,
-    height: 475,
-    wide: true,
-    alt: "Un'aula con parete verde e una grande stampa dei Beatles.",
-    title: 'Aule',
-    text: 'Ogni aula ha il suo colore e il suo carattere.',
-  },
 ];
 
 export const REVIEWS = [
