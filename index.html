@@ -4,20 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CFM Centro di Formazione Musicale | Scuola di musica a Palermo</title>
-  <meta name="description" content="CFM Centro di Formazione Musicale a Palermo: lezioni di musica, sala prove climatizzata, studio di registrazione ed esami certificati RSL Rockschool.">
+  <meta name="description" content="CFM Centro di Formazione Musicale a Palermo: corsi di strumento e canto, sala prove, studio di registrazione ed esami certificati RSL Rockschool. Lezione di prova gratuita.">
   <link rel="canonical" href="https://www.example.com/">
   <meta property="og:title" content="CFM Centro di Formazione Musicale | Palermo">
-  <meta property="og:description" content="Scuola di musica professionale e seria a Palermo: lezioni, sala prove, studio di registrazione ed esami RSL Rockschool.">
+  <meta property="og:description" content="Scuola di musica professionale e seria a Palermo: corsi, sala prove, studio di registrazione ed esami RSL Rockschool.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0b5c63">
+  <meta property="og:image" content="https://www.example.com/assets/img/sala-prove.jpg">
+  <meta name="theme-color" content="#0f0e0d">
+  <link rel="preload" as="image" href="assets/img/sala-prove.jpg">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "MusicSchool",
     "name": "CFM Centro di Formazione Musicale",
-    "description": "Scuola di musica a Palermo con lezioni, sala prove climatizzata, studio di registrazione ed esami certificati RSL Rockschool.",
+    "description": "Scuola di musica a Palermo con corsi di strumento e canto, sala prove, studio di registrazione ed esami certificati RSL Rockschool.",
     "telephone": "+39 091 507 7683",
+    "image": "https://www.example.com/assets/img/sala-prove.jpg",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Via Montepellegrino, 151",
@@ -26,6 +29,10 @@
       "addressRegion": "PA",
       "addressCountry": "IT"
     },
+    "sameAs": [
+      "https://www.instagram.com/cfmpalermo/",
+      "https://www.facebook.com/cfmacademy/"
+    ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
@@ -41,14 +48,16 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="CFM Centro di Formazione Musicale, home">CFM <span>Centro di Formazione Musicale</span></a>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">CFM</span><span class="brand-name">Centro di Formazione Musicale</span></a>
       <nav aria-label="Navigazione principale">
         <ul class="nav-list">
-          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#corsi">Corsi</a></li>
+          <li><a href="#spazi">Spazi</a></li>
           <li><a href="#recensioni">Recensioni</a></li>
           <li><a href="#contatti">Contatti</a></li>
         </ul>
       </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="tel:+390915077683">Chiama</a>
     </div>
   </header>
 
@@ -56,114 +65,139 @@
     <section class="hero" id="top" aria-labelledby="hero-titolo">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Scuola di musica · Palermo</p>
-          <h1 id="hero-titolo">Una scuola di musica <em>seria</em>, calda e professionale</h1>
+          <p class="eyebrow">Scuola di musica · Via Montepellegrino, Palermo</p>
+          <h1 id="hero-titolo">Una scuola di musica <em>seria</em>, con una sala prove che suona davvero.</h1>
           <blockquote class="hero-quote">
-            <p>“Scuola di Musica professionale e seria, personale sempre disponibile e gentile. Attrezzatura nelle varie aule sofisticata e di qualità. Ottima sala prove con ambiente climatizzato e strumentazione veramente super!”</p>
-            <footer>— Giuseppe Madonia, Local Guide su Google</footer>
+            <p>“Personale sempre disponibile e gentile. Attrezzatura nelle varie aule sofisticata e di qualità. Ottima sala prove con ambiente climatizzato e strumentazione veramente super!”</p>
+            <footer><span class="stars" aria-hidden="true">★★★★★</span> Giuseppe Madonia, Local Guide su Google</footer>
           </blockquote>
           <div class="cta-group">
             <a class="btn btn-primary" href="tel:+390915077683">Chiama 091 507 7683</a>
-            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Montepellegrino+151+90142+Palermo" target="_blank" rel="noopener">Indicazioni stradali<span class="visually-hidden"> (si apre in una nuova scheda)</span></a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Montepellegrino+151+90142+Palermo" target="_blank" rel="noopener">Indicazioni stradali<span class="visually-hidden"> (si apre in una nuova scheda)</span></a>
           </div>
-          <p class="rating-line"><span aria-hidden="true">★★★★★</span> <strong>4,9 su 5</strong> con 16 recensioni su Google</p>
+          <p class="rating-line"><strong>4,9 su 5</strong> · 16 recensioni su Google</p>
         </div>
         <figure class="hero-media">
-          <div class="photo-placeholder" role="img" aria-label="Segnaposto per foto della reception e della sala d'attesa del centro">
-            <span>Foto reception / sala d'attesa<br><small>da sostituire con foto reale</small></span>
-          </div>
+          <img src="assets/img/sala-prove.jpg" width="530" height="529" alt="La sala prove del CFM: pareti fonoassorbenti nere, pannelli in legno, strisce di luce LED e una batteria al centro." fetchpriority="high">
+          <figcaption>La sala prove di Via Montepellegrino</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section" id="servizi" aria-labelledby="servizi-titolo">
+    <section class="section" id="corsi" aria-labelledby="corsi-titolo">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Cosa offriamo</p>
-          <h2 id="servizi-titolo">Tutto quello che serve per suonare</h2>
+        <header class="section-head split-head">
+          <div>
+            <p class="eyebrow">Corsi</p>
+            <h2 id="corsi-titolo">Strumento, voce e produzione</h2>
+          </div>
+          <p class="lead">Lezioni individuali e di gruppo per principianti ed esperti. La prima lezione di prova è gratuita e senza impegno.</p>
         </header>
-        <div class="cards">
-          <article class="card">
-            <h3>Lezioni di musica</h3>
-            <p>Lezioni con maestri che coinvolgono gli allievi anche in esibizioni dal vivo, non solo in lezioni private.</p>
-          </article>
-          <article class="card">
-            <h3>Sala prove climatizzata</h3>
-            <p>Ambiente confortevole e strumentazione di qualità per provare con band e ensemble.</p>
-          </article>
-          <article class="card">
-            <h3>Studio di registrazione</h3>
-            <p>Uno spazio dedicato per registrare le proprie idee e i propri brani.</p>
-          </article>
-          <article class="card">
-            <h3>Esami RSL Rockschool</h3>
-            <p>Esami certificati RSL Rockschool per misurare e certificare i propri progressi.</p>
-          </article>
+        <ul class="course-list">
+          <li><span class="num" aria-hidden="true">01</span>Chitarra</li>
+          <li><span class="num" aria-hidden="true">02</span>Basso</li>
+          <li><span class="num" aria-hidden="true">03</span>Canto moderno</li>
+          <li><span class="num" aria-hidden="true">04</span>Batteria</li>
+          <li><span class="num" aria-hidden="true">05</span>Pianoforte</li>
+          <li><span class="num" aria-hidden="true">06</span>Violino</li>
+          <li><span class="num" aria-hidden="true">07</span>Music production</li>
+        </ul>
+        <a class="btn btn-outline" href="tel:+390915077683">Prenota la lezione di prova</a>
+      </div>
+    </section>
+
+    <section class="section section-night" aria-labelledby="rsl-titolo">
+      <div class="container rsl-grid">
+        <div>
+          <p class="eyebrow">Certificazioni</p>
+          <h2 id="rsl-titolo">Centro autorizzato RSL&nbsp;Rockschool per la Sicilia</h2>
+        </div>
+        <div>
+          <p class="lead">Qui puoi preparare e sostenere gli esami RSL Rockschool, l'ente britannico che certifica la preparazione degli studenti di musica con diplomi riconosciuti a livello internazionale.</p>
+          <p class="muted">Un modo concreto per misurare i progressi, grado dopo grado.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" aria-labelledby="gallery-titolo">
+    <section class="section" id="spazi" aria-labelledby="spazi-titolo">
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Gli spazi</p>
-          <h2 id="gallery-titolo">Vieni a trovarci</h2>
+          <h2 id="spazi-titolo">Aule, sala prove e studio di registrazione</h2>
         </header>
-        <div class="gallery">
-          <div class="photo-placeholder" role="img" aria-label="Segnaposto per foto della sala con pianoforte digitale e leggio"><span>Foto sala con pianoforte<br><small>da sostituire con foto reale</small></span></div>
-          <div class="photo-placeholder" role="img" aria-label="Segnaposto per foto della sala prove"><span>Foto sala prove<br><small>da sostituire con foto reale</small></span></div>
+        <div class="bento">
+          <figure class="tile tile-wide">
+            <img src="assets/img/studio-registrazione.jpg" width="640" height="470" loading="lazy" alt="La sala di ripresa vista dal vetro della regia: batteria, amplificatori e pannelli acustici.">
+            <figcaption><strong>Studio di registrazione</strong> Per registrare e produrre i propri brani.</figcaption>
+          </figure>
+          <figure class="tile">
+            <img src="assets/img/reception.jpg" width="576" height="576" loading="lazy" alt="La reception: parete rossa con il logo CFM a forma di chitarra, plettri decorativi sul muro e un divano rosso.">
+            <figcaption><strong>Reception</strong> L'accoglienza, all'ingresso della scuola.</figcaption>
+          </figure>
+          <figure class="tile">
+            <img src="assets/img/aula-lezioni.jpg" width="640" height="475" loading="lazy" alt="Un'aula con parete arancione, postazione con tastiere, monitor e amplificatore.">
+            <figcaption><strong>Lezioni individuali</strong> Postazioni attrezzate con strumenti e amplificazione.</figcaption>
+          </figure>
+          <figure class="tile tile-wide">
+            <img src="assets/img/aula-verde.jpg" width="640" height="475" loading="lazy" alt="Un'aula con parete verde e una grande stampa dei Beatles.">
+            <figcaption><strong>Aule</strong> Ogni aula ha il suo colore e il suo carattere.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section" id="recensioni" aria-labelledby="recensioni-titolo">
+    <section class="section section-paper" id="recensioni" aria-labelledby="recensioni-titolo">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Cosa dicono di noi</p>
-          <h2 id="recensioni-titolo">Le recensioni dei nostri allievi</h2>
-          <p class="rating-summary"><strong>4,9</strong> su 5 · 16 recensioni su Google</p>
+        <header class="section-head split-head">
+          <div>
+            <p class="eyebrow">Recensioni</p>
+            <h2 id="recensioni-titolo">Cosa dicono gli allievi</h2>
+          </div>
+          <p class="score"><span class="score-num">4,9</span><span class="score-meta"><span class="stars" aria-hidden="true">★★★★★</span> 16 recensioni su Google</span></p>
         </header>
         <div class="reviews">
           <blockquote class="review">
             <p>“Scuola di Musica eccezionale, ambiente caloroso e professionale, mi sono divertito e ho imparato tanto con i maestri che non si limitano a lezioni private ma coinvolgono gli allievi in esibizioni dal vivo.”</p>
-            <footer>— Daniele Ferlazzo, ★★★★★</footer>
+            <footer>Daniele Ferlazzo <span class="stars" aria-label="5 stelle su 5">★★★★★</span></footer>
           </blockquote>
           <blockquote class="review">
-            <p>“Scuola di Musica professionale e seria, personale sempre disponibile e gentile. Attrezzatura nelle varie aule sofisticata e di qualità. Ottima sala prove con ambiente climatizzato e strumentazione veramente super!”</p>
-            <footer>— Giuseppe Madonia, Local Guide, ★★★★★</footer>
+            <p>“Scuola di Musica professionale e seria, personale sempre disponibile e gentile. Attrezzatura nelle varie aule sofisticata e di qualità.”</p>
+            <footer>Giuseppe Madonia, Local Guide <span class="stars" aria-label="5 stelle su 5">★★★★★</span></footer>
           </blockquote>
         </div>
-        <p class="reviews-link"><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Montepellegrino+151+90142+Palermo" target="_blank" rel="noopener">Leggi tutte le recensioni su Google<span class="visually-hidden"> (si apre in una nuova scheda)</span></a></p>
+        <p class="reviews-link"><a href="https://www.google.com/maps/search/?api=1&amp;query=CFM+Centro+di+Formazione+Musicale+Via+Montepellegrino+151+Palermo" target="_blank" rel="noopener">Leggi tutte le recensioni su Google<span class="visually-hidden"> (si apre in una nuova scheda)</span></a></p>
       </div>
     </section>
 
-    <section class="section section-alt" id="contatti" aria-labelledby="contatti-titolo">
+    <section class="section" id="contatti" aria-labelledby="contatti-titolo">
       <div class="container contact-grid">
         <div>
           <p class="eyebrow">Contatti</p>
           <h2 id="contatti-titolo">Passa a trovarci o chiamaci</h2>
           <dl class="contact-list">
-            <dt>Indirizzo</dt>
-            <dd>Via Montepellegrino, 151<br>90142 Palermo (PA)</dd>
-            <dt>Telefono</dt>
-            <dd><a href="tel:+390915077683">091 507 7683</a></dd>
-            <dt>Orari</dt>
-            <dd>Orari di apertura da confermare</dd>
+            <div><dt>Indirizzo</dt><dd>Via Montepellegrino, 151<br>90142 Palermo (PA)</dd></div>
+            <div><dt>Telefono</dt><dd><a href="tel:+390915077683">091 507 7683</a></dd></div>
+            <div><dt>Orari</dt><dd>Da confermare</dd></div>
+            <div><dt>Social</dt><dd><a href="https://www.instagram.com/cfmpalermo/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (si apre in una nuova scheda)</span></a> · <a href="https://www.facebook.com/cfmacademy/" target="_blank" rel="noopener">Facebook<span class="visually-hidden"> (si apre in una nuova scheda)</span></a></dd></div>
           </dl>
-          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Montepellegrino+151+90142+Palermo" target="_blank" rel="noopener">Ottieni indicazioni<span class="visually-hidden"> (si apre in una nuova scheda)</span></a>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="tel:+390915077683">Chiama 091 507 7683</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Montepellegrino+151+90142+Palermo" target="_blank" rel="noopener">Ottieni indicazioni<span class="visually-hidden"> (si apre in una nuova scheda)</span></a>
+          </div>
         </div>
-        <div class="map-placeholder" role="img" aria-label="Segnaposto per la mappa di Via Montepellegrino 151, Palermo">
-          <span>Mappa: Via Montepellegrino, 151, Palermo</span>
-        </div>
+        <figure class="contact-media">
+          <img src="assets/img/reception.jpg" width="576" height="576" loading="lazy" alt="L'ingresso del CFM con il logo a forma di chitarra sulla parete rossa.">
+        </figure>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>CFM Centro di Formazione Musicale</strong><br>Via Montepellegrino, 151 · 90142 Palermo (PA)</p>
-      <p><a href="tel:+390915077683">091 507 7683</a></p>
-      <p class="small">© 2026 CFM Centro di Formazione Musicale. Tutti i diritti riservati.</p>
+      <p class="footer-brand"><span class="brand-mark">CFM</span> Centro di Formazione Musicale</p>
+      <p>Via Montepellegrino, 151 · 90142 Palermo (PA)<br><a href="tel:+390915077683">091 507 7683</a></p>
+      <p><a href="https://www.instagram.com/cfmpalermo/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (si apre in una nuova scheda)</span></a> · <a href="https://www.facebook.com/cfmacademy/" target="_blank" rel="noopener">Facebook<span class="visually-hidden"> (si apre in una nuova scheda)</span></a></p>
+      <p class="small">© 2026 CFM Centro di Formazione Musicale. Foto: archivio CFM.</p>
     </div>
   </footer>
 </body>
