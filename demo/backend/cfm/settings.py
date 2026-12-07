@@ -28,6 +28,13 @@ ALLOWED_HOSTS = [
     if h.strip()
 ]
 
+# Origini fidate per i POST con CSRF (admin Django dietro HTTPS, es. Vercel).
+CSRF_TRUSTED_ORIGINS = [
+    o.strip()
+    for o in os.environ.get("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",")
+    if o.strip()
+]
+
 INSTALLED_APPS = [
     "django.contrib.admin",
     "django.contrib.auth",
@@ -82,6 +89,14 @@ if os.environ.get("CFM_DB_ENGINE", "sqlite") == "postgres":
             "PORT": os.environ.get("POSTGRES_PORT", "5432"),
         }
     }
+    # Supabase richiede TLS; il pooler in transaction mode (porta 6543) non
+    # supporta i cursori server-side né le prepared statement persistenti.
+    DATABASES["default"]["OPTIONS"] = {
+        "sslmode": os.environ.get("POSTGRES_SSLMODE", "require"),
+    }
+    if DATABASES["default"]["PORT"] == "6543":
+        DISABLE_SERVER_SIDE_CURSORS = True
+        CONN_MAX_AGE = 0
 else:
     DATABASES = {
         "default": {
