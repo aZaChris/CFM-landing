@@ -100,6 +100,55 @@ p { margin: 0 0 1rem; }
 .nav-list a { display: inline-block; padding: .5rem 0; text-decoration: none; font-size: var(--fs-small); font-weight: 500; color: var(--on-night-soft); }
 .nav-list a:hover { color: var(--on-night); text-decoration: underline; }
 
+/* Nastro corsi (marquee) */
+.marquee {
+  position: relative;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--on-night-soft);
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--hairline-night);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 32s linear infinite;
+}
+.marquee.is-paused .marquee-track,
+.marquee-track:hover { animation-play-state: paused; }
+.marquee-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0 1.5rem;
+  gap: 2.5rem;
+  white-space: nowrap;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--on-night-soft);
+}
+.marquee-list li { position: relative; padding-right: 2.5rem; }
+.marquee-list li::after {
+  content: "•"; position: absolute; right: 0; color: var(--oak);
+}
+.marquee-toggle {
+  position: absolute; right: 1rem; top: 50%; transform: translateY(-50%);
+  z-index: 2; display: inline-flex; align-items: center;
+  background: var(--night); color: var(--on-night-soft);
+  border: 1px solid var(--hairline-night); border-radius: 999px;
+  padding: .3rem .9rem; font-size: var(--fs-small); font-weight: 600;
+  cursor: pointer; transition: color .2s ease, border-color .2s ease;
+}
+.marquee-toggle:hover,
+.marquee-toggle:focus-visible { color: var(--on-night); border-color: var(--on-night-soft); }
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
 /* Hero (mondo notte) */
 .hero { background: var(--night); color: var(--on-night); padding: clamp(3rem, 7vw, 6rem) 0 var(--section); }
 .hero-grid { display: grid; gap: 3rem; align-items: center; }
@@ -197,4 +246,5 @@ p { margin: 0 0 1rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
+  .marquee-track { animation: none; }
 }
