@@ -1,2 +1,4 @@
 ﻿.talia/
 
+.vercel
+.env*
