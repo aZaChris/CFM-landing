@@ -1,0 +1,6 @@
+# File esclusi dal pacchetto inviato a Vercel.
+.venv/
+db.sqlite3
+.env
+__pycache__/
+*.pyc
